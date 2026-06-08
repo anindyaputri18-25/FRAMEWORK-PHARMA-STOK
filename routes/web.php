@@ -7,7 +7,7 @@ use App\Http\Controllers\MedicineController;
 use App\Http\Controllers\LandingController;
 
 // PUBLIC ROUTES
-Route::get('/', [LandingController::class, 'index'])->name('landing');
+Route::get('/pharma-stok', [LandingController::class, 'index'])->name('landing');
 
 // Auth
 Route::get('/login',    [AuthController::class, 'showLogin'])->name('login');
